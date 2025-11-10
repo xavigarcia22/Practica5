@@ -1,0 +1,6 @@
+site_name: Practica 5
+theme:
+  name: material
+nav:
+  - Inici: index.md
+  - Practica 1: U2_practica5_Xavi_Garcia/U2_practica5_Xavi_Garcia.md
